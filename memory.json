@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mem_1",
+    "agent": "Learning Agent",
+    "key": "windows_cpu_optimization",
+    "content": "Windows 11 CPU-only dev setups require disabling automatic pre-allocations in PyTorch and configuring Node clusters to handle synchronous streams to prevent RAM paging.",
+    "timestamp": "2026-06-30T10:06:07.106Z"
+  },
+  {
+    "id": "mem_2",
+    "agent": "Research Agent",
+    "key": "lightweight_embeddings",
+    "content": "For zero-cost local similarity search on Windows, lowdb combined with direct cosine similarity math on small JSON vectors outperforms full ChromaDB services.",
+    "timestamp": "2026-06-30T11:06:07.106Z"
+  },
+  {
+    "id": "mem_3",
+    "agent": "Coding Agent",
+    "key": "express_routing_pattern",
+    "content": "Standard Express proxy patterns must handle JSON errors gracefully and lazy-load Gemini client structures to avert startup failures on invalid API keys.",
+    "timestamp": "2026-06-30T11:36:07.106Z"
+  }
+]

@@ -1,0 +1,264 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Design a local audio translation model pipeline",
+      "description": "Map out the architecture to translate voice inputs to text using lightweight local CPU libraries and Google Gemini API.",
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "category": "STUDY",
+      "dueDate": "2026-06-30",
+      "estimatedTime": 120,
+      "actualTime": 45,
+      "tags": [
+        "AI",
+        "Gemini",
+        "Audio"
+      ],
+      "subtasks": [
+        {
+          "id": "sub-1-1",
+          "title": "Review @google/genai SDK instructions",
+          "completed": true
+        },
+        {
+          "id": "sub-1-2",
+          "title": "Benchmark latency of local TTS alternatives",
+          "completed": false
+        },
+        {
+          "id": "sub-1-3",
+          "title": "Create Express proxy endpoint /api/translate-audio",
+          "completed": false
+        }
+      ],
+      "dependencies": [],
+      "createdAt": "2026-06-29T12:06:07.108Z"
+    },
+    {
+      "id": "task-2",
+      "title": "Optimize local vector DB indexes for CPU execution",
+      "description": "Analyze HNSW parameter bounds (M, efConstruction) to optimize search latency on low RAM hardware without GPU support.",
+      "status": "TODO",
+      "priority": "HIGH",
+      "category": "CODING",
+      "dueDate": "2026-07-02",
+      "estimatedTime": 180,
+      "actualTime": 0,
+      "tags": [
+        "VectorDB",
+        "CPU",
+        "Optimization"
+      ],
+      "subtasks": [
+        {
+          "id": "sub-2-1",
+          "title": "Research HNSW latency profiles under low cache bounds",
+          "completed": false
+        },
+        {
+          "id": "sub-2-2",
+          "title": "Set up test index with 10k mock embeddings",
+          "completed": false
+        }
+      ],
+      "dependencies": [],
+      "createdAt": "2026-06-30T12:06:07.108Z"
+    },
+    {
+      "id": "task-3",
+      "title": "Configure local n8n webhook listener",
+      "description": "Boot n8n locally on port 5678 and create an active webhook trigger connecting to our Express server.",
+      "status": "COMPLETED",
+      "priority": "MEDIUM",
+      "category": "CODING",
+      "dueDate": "2026-06-29",
+      "estimatedTime": 60,
+      "actualTime": 50,
+      "tags": [
+        "n8n",
+        "Webhook",
+        "Local"
+      ],
+      "subtasks": [
+        {
+          "id": "sub-3-1",
+          "title": "Install n8n globally via npm",
+          "completed": true
+        },
+        {
+          "id": "sub-3-2",
+          "title": "Connect basic Webhook node",
+          "completed": true
+        }
+      ],
+      "dependencies": [],
+      "createdAt": "2026-06-28T12:06:07.108Z",
+      "completedAt": "2026-06-29T12:06:07.108Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Personal AI OS Core",
+      "description": "Integrating 7 intelligent agents, persistent database state, and local n8n automation flow pipelines.",
+      "color": "from-orange-500 to-amber-600",
+      "icon": "Cpu",
+      "targetDate": "2026-07-30",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "proj-2",
+      "name": "Junior AI Engineering Syllabus",
+      "description": "Mastering neural networks, agentic RAG, tool validation, and building production-ready SaaS platforms.",
+      "color": "from-indigo-500 to-violet-600",
+      "icon": "BookOpen",
+      "targetDate": "2026-08-29",
+      "status": "ACTIVE"
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal-1",
+      "title": "Master AI Agent Architectures",
+      "description": "Able to build fully autonomous multi-agent loops that write tests, fix compiler errors, and deploy Boilers.",
+      "targetDate": "2026-07-30",
+      "category": "LEARNING",
+      "progress": 45,
+      "status": "IN_PROGRESS"
+    }
+  ],
+  "habits": [
+    {
+      "id": "habit-1",
+      "name": "AI Study & Scaffold Coding",
+      "frequency": "DAILY",
+      "streak": 5,
+      "lastCompleted": "2026-06-29",
+      "color": "bg-orange-500",
+      "history": {}
+    },
+    {
+      "id": "habit-2",
+      "name": "2 Hours Active Deep Work",
+      "frequency": "DAILY",
+      "streak": 3,
+      "lastCompleted": "2026-06-29",
+      "color": "bg-pink-500",
+      "history": {}
+    },
+    {
+      "id": "habit-3",
+      "name": "3 Liters Water Intake",
+      "frequency": "DAILY",
+      "streak": 1,
+      "lastCompleted": "",
+      "color": "bg-blue-500",
+      "history": {}
+    }
+  ],
+  "deepWorkSessions": [
+    {
+      "id": "sess-1",
+      "title": "Configured multi-agent backend controller REST endpoints",
+      "duration": 120,
+      "date": "2026-06-29",
+      "time": "10:30",
+      "productivityScore": 9,
+      "focusQuality": 8,
+      "distractions": 2,
+      "interruptions": [
+        "Phone vibration notification"
+      ],
+      "category": "CODING"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "subj-1",
+      "name": "AI Engineering & Agents",
+      "color": "indigo",
+      "topics": [
+        {
+          "id": "top-1-1",
+          "name": "Gemini Structured JSON Outputs",
+          "status": "MASTERED",
+          "lastStudied": "2026-06-29T12:06:07.108Z",
+          "notes": "Learned that the gemini SDK uses JSON schema parameters explicitly inside model options."
+        },
+        {
+          "id": "top-1-2",
+          "name": "Vector Database Embedding Optimization",
+          "status": "IN_PROGRESS",
+          "lastStudied": "2026-06-30T12:06:07.108Z",
+          "notes": "Researching distance metrics. Cosine similarity is excellent for standard texts."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-1",
+      "subjectId": "subj-1",
+      "front": "What is Active Recall?",
+      "back": "A learning practice where you actively stimulate memory retrieval instead of passive re-reading. For example, answering questions without looking at notes, forcing neural connections to strengthen.",
+      "box": 3,
+      "nextReviewDate": "2026-07-04",
+      "status": "REVIEW",
+      "history": []
+    },
+    {
+      "id": "fc-2",
+      "subjectId": "subj-1",
+      "front": "Explain the Leitner Flashcard system.",
+      "back": "A spaced repetition system utilizing numbered card boxes (1 to 5). Cards start in Box 1. On correct answers, they move to the next higher Box. On incorrect answers, they return to Box 1. Boxes with higher numbers are reviewed less frequently.",
+      "box": 2,
+      "nextReviewDate": "2026-07-02",
+      "status": "LEARNING",
+      "history": []
+    }
+  ],
+  "workoutLogs": [
+    {
+      "id": "work-1",
+      "date": "2026-06-29",
+      "type": "STRENGTH",
+      "title": "Upper Body Hypertrophy (CPU Leverage Strength)",
+      "duration": 45,
+      "caloriesBurned": 320,
+      "notes": "Felt strong! Focused on posture.",
+      "exercises": [
+        {
+          "name": "Push Ups",
+          "sets": [
+            {
+              "reps": 15,
+              "weight": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "healthMetrics": {},
+  "journalEntries": [],
+  "settings": {
+    "userName": "Nikhil Kamble",
+    "focusHoursTarget": 12,
+    "studyTargetMinutes": 90,
+    "waterTargetMl": 3000,
+    "calorieTarget": 2500,
+    "stepTarget": 10000,
+    "theme": "DARK_GLASS",
+    "dashboardBlockOrder": [
+      "recommendation",
+      "status",
+      "timer",
+      "habits",
+      "tasks",
+      "fitness",
+      "notes",
+      "calendar"
+    ]
+  }
+}

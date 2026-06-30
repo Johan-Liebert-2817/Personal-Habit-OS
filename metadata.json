@@ -1,0 +1,6 @@
+{
+  "name": "Personal AI OS",
+  "description": "A multi-agent personal operating system for high-speed AI engineering, coordinated via n8n and powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
